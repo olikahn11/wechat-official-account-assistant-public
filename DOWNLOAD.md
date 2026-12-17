@@ -1,53 +1,18 @@
-# 下载与安装
+# 下载与安装 · 小黄内容助手 0.5.1
 
-## 当前版本：Mac、Windows 0.4.3（2026-11-09）
+[官网产品页](https://xiaohuang365.com/software/wechat#downloads)和 [GitHub 发布页](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.5.1)提供相同的公版文件。[查看 SHA-256 校验表](https://wx.xiaohuang365.com/download/SHA256SUMS-0.5.1.txt)。
 
-两个下载地址的安装包完全一样：
+| 电脑 | 首选 | 备用 |
+| --- | --- | --- |
+| Apple 芯片 Mac，macOS 14 及以上 | [DMG 安装包](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-macOS-0.5.1.dmg) | [ZIP](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-macOS-0.5.1.zip) |
+| Windows 10 / 11 x64 | [Setup 安装包](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-Windows-0.5.1-Setup.exe) | [免安装 ZIP](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-Windows-0.5.1.zip) |
 
-- 国内下载（推荐）：<https://wx.xiaohuang365.com/download/>
-- GitHub：[v0.4.3 Release](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.4.3)（历史版本都在 [Releases](https://github.com/olikahn11/wechat-official-account-assistant-public/releases) 里；国内下载页只放最新版）
+Mac 打开 DMG，把小黄拖入「应用程序」，再从那里打开。Windows 双击 Setup 按提示安装。使用免安装版时，请把整个 ZIP 解压到新的独立文件夹，保留配套文件。
 
-文件：
+Mac 版暂未经过 Apple 公证，Windows 版暂无发布者签名。遇到系统提示时，先核对来源、文件名和 SHA-256。Mac 在终端使用 `shasum -a 256 文件路径`，Windows 在 PowerShell 使用 `Get-FileHash -Algorithm SHA256 文件路径`。若结果不一致、提示文件损坏或检测到威胁，请停止安装。[Apple 安全打开应用说明](https://support.apple.com/zh-cn/102445)
 
-- Mac 安装包：`Xiaohuang-Content-Assistant-macOS-0.4.3.dmg`（需要 macOS 14 或更新版本）
-- Mac 备用压缩包：`Xiaohuang-Content-Assistant-macOS-0.4.3.zip`
-- Windows 安装程序：`Xiaohuang-Content-Assistant-Windows-0.4.3-Setup.exe`（需要 Windows 10 或 11，64 位；Windows 7、8 和 32 位系统装不了，安装时会提示）
-- Windows 免安装压缩包：`Xiaohuang-Content-Assistant-Windows-0.4.3.zip`
-- 文件校验：`SHA256SUMS-0.4.3.txt`
-- 用户协议：[查看](https://xiaohuang365.com/software/wechat/terms.html)
+## 已有稿件如何升级
 
-## Mac 安装
+先保存稿件，建议备份重要资料。打开「更新 → 软件更新」，按提示操作。旧版找不到该菜单时，可以直接从上方下载安装包。使用同一系统账户，保留原资料目录，勿将程序装入存放稿件的目录。升级后核对文章、原图、素材和授权再清理旧文件。素材更新另在「更新 → 素材更新」中查看。
 
-1. 双击打开下载的 DMG。
-2. 把「小黄内容助手」拖进旁边的「应用程序」文件夹。
-3. 打开「应用程序」，双击「小黄内容助手」。
-4. 当前版本还没有做苹果公证，第一次打开会被拦：打开「系统设置 → 隐私与安全性」，往下拉到「安全性」，
-   找到「小黄内容助手」，点「仍要打开」，再输入这台 Mac 的开机密码确认。之后打开就不会再拦了。
-
-注意：新版 macOS 已经不能用「按住 Control 点图标 → 打开」绕过，请按第 4 步操作。
-
-升级到新版本后，如果弹出「小黄内容助手想要使用你的钥匙串」，输入开机密码、点「始终允许」即可
-（软件把连接公众号的凭据存在钥匙串里）。
-
-## Windows 安装
-
-1. 双击下载的安装程序，按提示安装（可以改安装位置）。
-2. 如果弹出「Windows 已保护你的电脑」：点「更多信息」，再点「仍要运行」。
-   被拦是因为安装包还没有做微软的代码签名，不代表软件有问题；不放心可以先按下面「安全提示」核对文件。
-3. 装好后，桌面上会有「小黄内容助手」图标，双击打开。
-
-免安装压缩包：解压后双击里面的「小黄内容助手.exe」。
-
-Windows 版能写文章、套模板、插模块和挂件、导入 Word / PDF，也能由公众号管理员扫码连接后保存到公众号草稿箱。
-未连接公众号时，可复制排好版的正文和发布字段，到公众号后台粘贴；最终预览、群发或发表均在公众号后台完成。
-
-以前装过旧版「小黄公众号助手」（Windows 0.2.1）的：新版装在另一个位置，两个互不影响，旧版里的文章不会自动带过来。
-旧版 [Windows 0.2.1](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.2.1)
-仅保留历史下载（`Xiaohuang-WeChat-Assistant-Windows-0.2.1.exe`，只支持填写开发者接口连接）。
-
-## 安全提示
-
-- 只从本仓库 Release 页面、上面的国内下载地址，或「拾用集」公众号给的入口下载。
-- 安装前可以核对文件：Mac 在「终端」里运行 `shasum -a 256 下载的文件`，Windows 在 PowerShell 里运行 `Get-FileHash 下载的文件`，
-  结果应和 `SHA256SUMS-0.4.3.txt` 里的一致（Windows 显示的是大写字母，大小写不同没关系）。
-- 不要向任何人发送公众号的登录密码、开发者密码（AppSecret）或验证码。
+[历史版本](https://github.com/olikahn11/wechat-official-account-assistant-public/releases) · [购买、激活和问题处理](FAQ.md)
