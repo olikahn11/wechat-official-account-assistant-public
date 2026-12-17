@@ -2,16 +2,16 @@
 
 把一份带图的稿件变成可以送审的公众号文章。左边选模板和素材，中间改正文，右边看手机效果。支持 Apple 芯片 Mac 和 Windows 10 / 11 x64。
 
-**[免费下载 0.5.2](https://xiaohuang365.com/software/wechat#downloads)** · [GitHub 备用下载](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.5.2) · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md)
+**[免费下载 0.5.1](https://xiaohuang365.com/software/wechat#downloads)** · [GitHub 备用下载](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.5.1) · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md)
 
 ![书店探访示例，插入工具和手机预览](screenshots/editor-window.jpg)
 
 ## 用一篇书店探访试试
 
-1. 把 Word 拖进编辑区，保留原文自动分区。也可以导入 Markdown、TXT、HTML 或有文字层的 PDF，或粘贴正文。准备标题、封面和摘要。
+1. 导入 Word、Markdown、TXT、HTML 或有文字层的 PDF，也可以粘贴正文。准备标题、封面和摘要。
 2. 从左侧选一套整篇模板，先看手机预览。只想改一句采访，可以从「样式」选引用或小标题。
 3. 在「插入」里加图、表格或自由画布。选中照片调整大小、切换图框，检查图注和段落间距。
-4. 点「公众号草稿」，由公众号管理员扫码授权，按账号权限保存到草稿箱或更新已关联的草稿。也可以复制排好的正文。最终预览和发布在微信公众平台完成。
+4. 点「发布准备」，由公众号管理员扫码授权，按账号权限保存到草稿箱或更新已关联的草稿。也可以复制排好的正文。最终预览和发布在微信公众平台完成。
 
 ![从样式库选择局部版式](screenshots/style-panel.jpg)
 
