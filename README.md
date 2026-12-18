@@ -2,7 +2,9 @@
 
 把一份带图的稿件变成可以送审的公众号文章。左边选模板和素材，中间改正文，右边看手机效果。支持 Apple 芯片 Mac 和 Windows 10 / 11 x64。
 
-**[免费下载 0.5.4](https://xiaohuang365.com/software/wechat#downloads)** · [GitHub 备用下载](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.5.4) · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md)
+**[免费下载 0.5.6](https://xiaohuang365.com/software/wechat#downloads)** · [GitHub 备用下载](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.5.6) · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md)
+
+[本版更新](CHANGELOG.md) · 改进 Word 清单识别、照片裁剪和文稿副本保存。
 
 ![书店探访示例，插入工具和手机预览](screenshots/editor-window.jpg)
 
