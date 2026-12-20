@@ -2,9 +2,9 @@
 
 把一份带图的稿件变成可以送审的公众号文章。左边选模板和素材，中间改正文，右边看手机效果。支持 Apple 芯片 Mac 和 Windows 10 / 11 x64。
 
-**[免费下载 0.5.8（应用服务器高速直连）](https://xiaohuang365.com/software/wechat#downloads)** · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md) · [GitHub 备份](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.5.8)
+**[免费下载 0.5.9（应用服务器直连）](https://xiaohuang365.com/software/wechat#downloads)** · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md) · [GitHub 备份](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.5.9)
 
-[本版更新](CHANGELOG.md) · Windows 全分辨率清晰度与多设备自适应比例优化，双端编辑区标题/作者/引言框精简并大幅释放写作空间。
+[本版更新](CHANGELOG.md) · 助手输入框常驻，本机整理免费，专业版支持连接自己的模型服务。
 
 ![书店探访示例，插入工具和手机预览](screenshots/editor-window.jpg)
 
@@ -23,7 +23,7 @@
 
 ## 免费使用和升级
 
-编辑、模板、素材、预览和基础出稿可免费体验。普通专业版增加「整理排版」，先查看识别出的结构和调整建议，确认后应用。AI 写作与配图另需相应权限和模型服务，普通专业版不含模型费用。
+本机整理排版、模板和素材更新免费。有效专业版可连接自己的模型服务，辅助写稿、配图和处理办公文档。软件授权不含模型费用。软件内购买或续期可自动激活，官网直购保留 XH1 激活码。Mac 与 Windows 均支持扫码连接公众号、保存和更新草稿。原有效专业版升级后不必重新购买。到期停止调用模型，保留免费功能和本机文稿，不自动扣款。
 
 从软件「升级专业版」进入官网，核对网页和本机号码再付款，回到原电脑等待自动激活。直接网页购买或使用老版本时，可手动输入 XH1 激活码。原码可继续使用。
 
