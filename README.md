@@ -2,7 +2,7 @@
 
 把一份带图的稿件变成可以送审的公众号文章。左边选模板和素材，中间改正文，右边看手机效果。支持 Apple 芯片 Mac 和 Windows 10 / 11 x64。
 
-**[免费下载 0.5.9（应用服务器直连）](https://xiaohuang365.com/software/wechat#downloads)** · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md) · [GitHub 备份](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.5.9)
+**[免费下载 0.6.0（应用服务器直连）](https://xiaohuang365.com/software/wechat#downloads)** · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md) · [GitHub 备份](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.6.0)
 
 [本版更新](CHANGELOG.md) · 助手输入框常驻，本机整理免费，专业版支持连接自己的模型服务。
 
@@ -27,4 +27,4 @@
 
 从软件「升级专业版」进入官网，核对网页和本机号码再付款，回到原电脑等待自动激活。直接网页购买或使用老版本时，可手动输入 XH1 激活码。原码可继续使用。
 
-[查看套餐](https://xiaohuang365.com/software/wechat#pricing) · [用户协议](https://xiaohuang365.com/software/wechat/terms.html) · [客服及售后](https://xiaohuang365.com/software/wechat/checkout#compliance) · [更新日志](CHANGELOG.md) · [版权说明](COPYRIGHT.md)
+[查看套餐](https://xiaohuang365.com/software/wechat#pricing) · [用户协议](https://wx.xiaohuang365.com/software/wechat/terms.html) · [客服及售后](https://wx.xiaohuang365.com/software/wechat/checkout#compliance) · [更新日志](CHANGELOG.md) · [版权说明](COPYRIGHT.md)
