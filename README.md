@@ -2,13 +2,13 @@
 
 小黄内容助手是一款 Windows 和 Mac 公众号排版软件。把 Word 稿件拖进去，软件会保留原文，自动分出标题、正文和图片。你可以只换一个小标题的样式，也可以给整篇文章套用模板，边改边看手机效果。
 
-**[小黄内容助手官方下载](https://xiaohuang365.com/software/wechat#downloads)** · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md) · [GitHub 备份](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.6.0)
+**[小黄内容助手官方下载](https://xiaohuang365.com/software/wechat#downloads)** · [安装与更新](DOWNLOAD.md) · [常见问题](FAQ.md) · [GitHub 备份](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.6.2)
 
 ## 手机看到介绍，怎么在电脑上下载？
 
 把[官网产品页](https://xiaohuang365.com/software/wechat)发给微信「文件传输助手」，再用电脑微信打开，点「免费下载」。也可以在微信公众号「拾用集」发送「小黄内容助手」获取下载链接。
 
-| 电脑 | 0.6.0 公版安装包 |
+| 电脑 | 0.6.2 公版安装包 |
 | --- | --- |
 | Windows 10 / 11，x64 | 选 Setup.exe |
 | Apple 芯片 Mac，macOS 14 及以上 | 选 DMG |
@@ -34,7 +34,7 @@
 
 不用连接 AI 就能导入稿件、整理排版、换模板、更新素材、复制排版和导出长图。要让 AI 帮你改稿、配图或处理 Word、表格、PPT 和 PDF，可以在有效专业版中连接自己的模型。第三方模型服务费另计。
 
-已有的有效专业版授权可继续使用。到期后停止调用模型，本机文稿和免费功能仍可用，不自动扣款。[查看 0.6.0 更新内容](CHANGELOG.md)
+已有的有效专业版授权可继续使用。到期后停止调用模型，本机文稿和免费功能仍可用，不自动扣款。[查看 0.6.2 更新内容](CHANGELOG.md)
 
 从软件「升级专业版」进入官网，核对网页和本机号码再付款，回到原电脑等待自动激活。直接网页购买或使用老版本时，可手动输入 XH1 激活码。原码可继续使用。
 
