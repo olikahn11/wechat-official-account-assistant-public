@@ -1,13 +1,13 @@
-# 下载与安装 · 小黄内容助手 0.6.3
+# 下载与安装 · 小黄内容助手 0.6.4
 
-[官网产品页](https://xiaohuang365.com/software/wechat#downloads)（国内应用服务器直连下载）提供官方公版安装包，[GitHub 发布页](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.6.3)保留同源备份。[查看 SHA-256 校验表](https://wx.xiaohuang365.com/download/SHA256SUMS-0.6.3.txt)。
+[官网产品页](https://xiaohuang365.com/software/wechat#downloads)（国内应用服务器直连下载）提供官方公版安装包，[GitHub 发布页](https://github.com/olikahn11/wechat-official-account-assistant-public/releases/tag/v0.6.4)保留同源备份。[查看 SHA-256 校验表](https://wx.xiaohuang365.com/download/SHA256SUMS-0.6.4.txt)。
 
 | 电脑 | 首选（应用服务器直连） | 备用（应用服务器直连） |
 | --- | --- | --- |
-| Apple 芯片 Mac，macOS 14 及以上 | [DMG 安装包](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-macOS-0.6.3.dmg) | [ZIP](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-macOS-0.6.3.zip) |
-| Windows 10 / 11 x64 | [Setup 安装包](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-Windows-0.6.3-Setup.exe) | [免安装 ZIP](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-Windows-0.6.3.zip) |
+| Apple 芯片 Mac，macOS 14 及以上 | [DMG 安装包](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-macOS-0.6.4.dmg) | [ZIP](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-macOS-0.6.4.zip) |
+| Windows 10 / 11 x64 | [Setup 安装包](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-Windows-0.6.4-Setup.exe) | [免安装 ZIP](https://wx.xiaohuang365.com/download/Xiaohuang-Content-Assistant-Windows-0.6.4.zip) |
 
-首次安装修复已在 Windows 11 24H2 x64 虚拟机中验证。
+上一版首次安装修复已在 Windows 11 24H2 x64 虚拟机中验证。
 
 Mac 打开 DMG，把小黄拖入「应用程序」，再从那里打开。Windows 双击 Setup 按提示安装。使用免安装版时，请把整个 ZIP 解压到新的独立文件夹，保留配套文件。
 
